@@ -98,10 +98,9 @@
 ## 執行方式
 
 1. 下載本 GitHub 專案。
-2. 從資料來源下載 dataset.csv。
-3. 將 CSV 放入專案資料夾。
-4. 開啟 RStudio，將工作目錄設為專案資料夾。
-5. 安裝所需套件：
+2. 使用 RStudio 開啟 BTS_music_archive.Rproj。
+3. 確認專案資料夾內包含 dataset.csv。
+4. 安裝下方所需的 R 套件。
 
 ```r
 install.packages(c(
@@ -113,14 +112,14 @@ install.packages(c(
 ))
 ```
 
-6. 執行分析程式：
+5. 執行分析程式：
 
 ```r
 source("BTS_analysis.R")
 ```
 
-7. 確認 BTS_Mood_Songs.csv 已產生。
-8. 啟動 Shiny 網站：
+6. 確認 BTS_Mood_Songs.csv 已產生。
+7. 啟動 Shiny 網站：
 
 ```r
 shiny::runApp(".")
@@ -133,7 +132,6 @@ shiny::runApp(".")
 - 熱門程度並非即時 Spotify 排名。
 - 情緒分類不代表歌曲歌詞的實際含義。
 - 推薦結果僅反映音樂特徵的相似性。
-- 原始 CSV 未隨專案上傳。
 
 ---
 
